@@ -6,6 +6,8 @@
 **Problem Statement:** AI Scam Shield — Detect, Explain & Prevent Digital Scams
 
 ScamGuard AI is an explainable AI-powered cybersecurity web application that detects digital scams, calculates a weighted 0–100 risk score, highlights suspicious phrases, explains psychological manipulation tactics, and provides actionable safety recommendations.
+<img width="1522" height="689" alt="image" src="https://github.com/user-attachments/assets/b59a1b10-d1e3-4347-8eec-21076758b369" />
+
 
 ---
 
