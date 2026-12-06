@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #050914;
+    color: #f1f5f9;
+  }
+}
+
+.glass-card {
+  background: rgba(13, 22, 44, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.hero-glow {
+  background: radial-gradient(
+    ellipse 70% 50% at 50% 0%,
+    rgba(59, 130, 246, 0.14),
+    rgba(139, 92, 246, 0.06) 50%,
+    transparent 80%
+  );
+}
