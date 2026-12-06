@@ -6,7 +6,16 @@ import type {
   HistoryListResponse,
 } from "../types/scamguard";
 
-const API_BASE = "/api";
+function resolveApiBase(): string {
+  const raw = (import.meta.env.VITE_API_URL || "").trim();
+  if (!raw) {
+    return "/api";
+  }
+  const normalized = raw.replace(/\/+$/, "").replace(/\/api$/i, "");
+  return `${normalized}/api`;
+}
+
+const API_BASE = resolveApiBase();
 
 async function handleResponse<T>(res: Response): Promise<T> {
   if (!res.ok) {
